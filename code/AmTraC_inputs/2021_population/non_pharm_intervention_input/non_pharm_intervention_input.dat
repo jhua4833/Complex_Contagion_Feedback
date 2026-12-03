@@ -1,0 +1,61 @@
+SD_intervention: 1
+n_detected_SD_trigger: 400
+compliance_rate_SD: 0.5
+duration_SD: 200
+FoI_SD_community: 0.1
+FoI_SD_work: 0.25
+FoI_SD_home: 1
+SD_assignment_period: 7
+
+opinion_based_compliance: 1
+beta_perc_initial: 0.5
+beta_perc_fatigue_rate: 0.0002
+opinion_threshold: 0.5
+
+opinion_horizon_mean_sigmoid_midpoint: 14
+opinion_horizon_std: 1
+opinion_horizon_mean_sigmoid_v: 0.25
+opinion_horizon_mean_sigmoid_delay: 60
+opinion_horizon_base: 7
+
+opinion_horizon_weight: 1.0
+
+social_pressure_weight: 0.4
+social_pressure_household: 0.5
+social_pressure_householdcluster: 0.0
+social_pressure_SLA: 0.0
+social_pressure_CD: 0.0
+social_pressure_workinggroup: 0.0
+social_pressure_class: 0.0
+social_pressure_grade: 0.0
+social_pressure_school: 0.0
+social_pressure_social_media: 0.5
+fraction_always_compliant: 0.25
+fraction_never_compliant: 0.25
+
+
+
+School_closure: 1
+n_detected_SC_trigger: 100
+duration_SC: 110
+FoI_SC_community: 0.5
+FoI_SC_work: 0.0
+FoI_SC_home: 1.0
+p_parent_stays_home: 0.25
+
+CI_intervention: 1
+compliance_rate_CI: 0.7
+FoI_CI_community: 0.25
+FoI_CI_work: 0.25
+FoI_CI_home: 1.0
+
+HQ_intervention: 1
+compliance_rate_HQ: 0.5
+duration_HQ: 7
+FoI_HQ_community: 0.25
+FoI_HQ_work: 0.25
+FoI_HQ_home: 2.0
+
+
+
+

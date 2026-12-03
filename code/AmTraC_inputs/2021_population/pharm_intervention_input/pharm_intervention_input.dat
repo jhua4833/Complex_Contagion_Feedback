@@ -1,0 +1,22 @@
+pharm_intervention: 1
+
+n_vac_per_week_PV: 0
+fraction_vac_pre_epidemic_PV: 0.45
+
+n_vac_per_week_GV: 0
+fraction_vac_pre_epidemic_GV: 0.45
+
+VEc_NR: 0.7
+VEt_NR: 0.4
+per_cycle_waning_VEc_NR: 0.00034
+per_cycle_waning_VEt_NR: 0.00034
+
+VEc_PV: 0.7
+VEt_PV: 0.4
+per_cycle_waning_VEc_PV: 0.00034
+per_cycle_waning_VEt_PV: 0.00034
+
+VEc_GV: 0.5
+VEt_GV: 0.4
+per_cycle_waning_VEc_GV: 0.00034
+per_cycle_waning_VEt_GV: 0.00034

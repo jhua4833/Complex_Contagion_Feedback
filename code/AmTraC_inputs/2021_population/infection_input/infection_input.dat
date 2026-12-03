@@ -1,0 +1,22 @@
+trans_scaler_mean: 23
+trans_scaler_std: 0
+
+incubation_period_mu: 1.013
+incubation_period_sig: 0.413
+
+recovery_period_hi: 11
+recovery_period_low: 7
+
+latent_period_mean: 0
+latent_period_std: 0
+
+after_recovery_period_mean: 60
+after_recovery_period_std: 0
+
+adult_symptomatic_fraction: 0.67
+child_symptomatic_fraction: 0.268
+asymptomatic_infectivity: 0.3
+
+
+Detection_base: 0.12
+Detection_asymp: 0.01
